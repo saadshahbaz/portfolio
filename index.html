@@ -510,6 +510,43 @@
             </li>
           </ul>
         </article>
+
+        <!-- Role 4: Leadership & Teaching Experience (McGill University) -->
+        <article class="relative glass-card p-6 sm:p-8">
+          <span class="absolute -left-[33px] sm:-left-[41px] top-8 w-4 h-4 rounded-full bg-sky-400/80 ring-4 ring-[#0B0F17]"></span>
+          
+          <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-2 mb-5">
+            <div>
+              <div class="inline-flex items-center gap-2 px-2.5 py-0.5 rounded-md bg-sky-500/10 border border-sky-400/25 text-sky-300 font-mono text-xs mb-2">
+                LEADERSHIP &amp; TEACHING
+              </div>
+              <h3 class="text-xl sm:text-2xl font-bold text-white">
+                Leadership &amp; Teaching Experience (McGill University)
+              </h3>
+              <p class="text-sky-400 font-medium text-sm sm:text-base">
+                Hack4Impact &amp; McGill School of Computer Science • Montreal, QC
+              </p>
+            </div>
+            <div class="font-mono text-xs sm:text-sm text-slate-400 bg-slate-900/80 px-3.5 py-1.5 rounded-xl border border-slate-800 self-start md:self-center">
+              August 2020 – December 2022
+            </div>
+          </div>
+
+          <ul class="space-y-3 text-sm sm:text-base text-slate-300">
+            <li class="flex items-start gap-3">
+              <span class="text-emerald-400 font-mono mt-1">▹</span>
+              <span><strong class="text-white">VP Finance &amp; Sponsorship — Hack4Impact McGill:</strong> Doubled annual corporate sponsorship revenue (+100%), led technical recruiting across 54 candidates, ran a 3-day full-stack bootcamp, and co-built a Flask/React food-distribution platform for the MADA community center.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-sky-400 font-mono mt-1">▹</span>
+              <span><strong class="text-white">Computer Science Help Desk Tutor — McGill University:</strong> Mentored 400+ undergraduate students in Python, Java, C, Bash, MIPS, and SQL, and led midterm/final review sessions for COMP-206 (Intro to Software Systems) attended by ~300 students.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-sky-400 font-mono mt-1">▹</span>
+              <span><strong class="text-white">Remote Learning Assistant — McGill University:</strong> Structured course web architecture and audited 300+ pages of digital curriculum for accessibility compliance.</span>
+            </li>
+          </ul>
+        </article>
       </div>
     </section>
 
@@ -526,7 +563,7 @@
         <!-- Interactive Filter Tabs -->
         <div id="filter-tabs" class="flex flex-wrap gap-2" role="tablist" aria-label="Filter projects by domain">
           <button type="button" data-filter="all" class="filter-btn active px-4 py-2 rounded-xl text-xs sm:text-sm font-medium border border-slate-700/80 bg-slate-900/70 text-slate-300 cursor-pointer">
-            All Systems (6)
+            All Systems (8)
           </button>
           <button type="button" data-filter="distributed" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-medium border border-slate-700/80 bg-slate-900/70 text-slate-300 cursor-pointer">
             Distributed Systems
@@ -685,6 +722,79 @@
             <span class="tech-pill">Web Scraping</span>
             <span class="tech-pill">PDF Automation</span>
             <span class="tech-pill">JavaScript</span>
+          </div>
+        </article>
+
+        <!-- Card 7: 13-Layer CNN Character Classifier -->
+        <article data-category="ai" class="project-card glass-card p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="font-mono text-xs px-2.5 py-1 rounded-lg bg-emerald-500/10 text-emerald-300 border border-emerald-400/25">
+                AI &amp; Automation
+              </span>
+              <span class="font-mono text-xs text-emerald-400">94.85% Val Acc</span>
+            </div>
+            <div class="flex items-start justify-between gap-2 mb-2.5">
+              <h3 class="text-lg font-bold text-white leading-snug">
+                13-Layer CNN Character Classifier
+              </h3>
+              <a
+                href="https://github.com/saadshahbaz/Image-Classification"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="shrink-0 inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-mono bg-slate-900/90 hover:bg-slate-800 text-sky-300 border border-sky-400/30 hover:border-sky-400 transition"
+                title="View on GitHub"
+              >
+                <span>GitHub</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+            <p class="text-sm text-slate-300 leading-relaxed mb-5">
+              Built and trained a custom 13-layer Convolutional Neural Network in Keras/TensorFlow to classify noisy alphanumeric MNIST datasets, achieving 94.85% validation accuracy.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-1.5 pt-4 border-t border-slate-800/80">
+            <span class="tech-pill">Python</span>
+            <span class="tech-pill">Keras</span>
+            <span class="tech-pill">TensorFlow</span>
+            <span class="tech-pill">CNN</span>
+            <span class="tech-pill">Computer Vision</span>
+          </div>
+        </article>
+
+        <!-- Card 8: Vaccination Logistics Database -->
+        <article data-category="distributed" class="project-card glass-card p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="font-mono text-xs px-2.5 py-1 rounded-lg bg-sky-500/10 text-sky-300 border border-sky-400/25">
+                Distributed Systems
+              </span>
+              <span class="font-mono text-xs text-sky-400">IBM DB2 &amp; Java</span>
+            </div>
+            <div class="flex items-start justify-between gap-2 mb-2.5">
+              <h3 class="text-lg font-bold text-white leading-snug">
+                Vaccination Logistics Database
+              </h3>
+              <a
+                href="https://github.com/saadshahbaz/Covid-Vaccine-DataBase"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="shrink-0 inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-mono bg-slate-900/90 hover:bg-slate-800 text-sky-300 border border-sky-400/30 hover:border-sky-400 transition"
+                title="View on GitHub"
+              >
+                <span>GitHub</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+            <p class="text-sm text-slate-300 leading-relaxed mb-5">
+              Designed a normalized relational schema (ER model and SQL DDLs on IBM DB2) paired with a Java clinical frontend to manage vaccine inventory, hospital slots, and patient prioritization.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-1.5 pt-4 border-t border-slate-800/80">
+            <span class="tech-pill">IBM DB2</span>
+            <span class="tech-pill">SQL DDL</span>
+            <span class="tech-pill">ER Modeling</span>
+            <span class="tech-pill">Java</span>
           </div>
         </article>
 
